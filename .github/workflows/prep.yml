@@ -1,0 +1,26 @@
+name: prep
+# ffmpeg / yt-dlp prep jobs (cut, grade, crop, transcode) so the VPS does no editing.
+# Branch prep/<id> holds job.json {id}, run.sh and in/*. Result: branch p/<id> with out/*.
+on:
+  push:
+    branches: ['prep/**']
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null
+          pip install -q -U yt-dlp || true
+      - name: run
+        run: mkdir -p out && bash run.sh
+      - name: push result
+        run: |
+          ID=$(jq -r .id job.json)
+          git config user.name render-bot; git config user.email render-bot@users.noreply.github.com
+          git checkout -q --orphan "p/$ID"; git rm -rqf --cached . ; git add -f out
+          git commit -qm "prep $ID"; git push -q origin "p/$ID"
