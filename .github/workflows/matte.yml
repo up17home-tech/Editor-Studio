@@ -1,0 +1,57 @@
+name: matte
+# Person cut-out (alpha matte) for "text behind subject" edits.
+# Push branch matte/<id> with job.json {"id","input":"in/<file>.mp4","ratio":0.4} + the input video.
+# Output: fg.webm (VP9 with alpha) + alpha.mp4 on branch m/<id>.
+on:
+  push:
+    branches: ["matte/**"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - id: job
+        run: |
+          echo "id=$(jq -r .id job.json | tr -cd 'a-zA-Z0-9_-')" >> $GITHUB_OUTPUT
+          echo "input=$(jq -r .input job.json)" >> $GITHUB_OUTPUT
+          echo "ratio=$(jq -r '.ratio // 0.4' job.json)" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+      - name: Matte
+        run: |
+          set -o pipefail; mkdir -p res
+          (
+          set -ex
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          pip install -q torch==2.3.1+cpu torchvision==0.18.1+cpu --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q av==12.3.0 pims tqdm
+          git clone -q --depth 1 https://github.com/PeterL1n/RobustVideoMatting rvm
+          curl -sSL -o rvm/rvm_mobilenetv3.pth https://github.com/PeterL1n/RobustVideoMatting/releases/download/v1.0.0/rvm_mobilenetv3.pth
+          IN="$PWD/${{ steps.job.outputs.input }}"
+          cd rvm
+          python - "$IN" "${{ steps.job.outputs.ratio }}" <<'PY'
+          import sys, torch, time
+          from model import MattingNetwork
+          from inference import convert_video
+          torch.set_num_threads(4)
+          m = MattingNetwork('mobilenetv3').eval(); m.load_state_dict(torch.load('rvm_mobilenetv3.pth', map_location='cpu'))
+          t = time.time()
+          convert_video(m, input_source=sys.argv[1], output_type='video', output_alpha='../res/alpha.mp4',
+                        downsample_ratio=float(sys.argv[2]), seq_chunk=8, device='cpu')
+          print('matte done', round(time.time() - t, 1), 's')
+          PY
+          cd ..
+          ffmpeg -v error -y -i "$IN" -i res/alpha.mp4 -filter_complex "[1:v]format=gray,scale=iw:ih[a];[0:v][a]alphamerge,format=yuva420p[v]" -map "[v]" -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 3M -auto-alt-ref 0 res/fg.webm
+          ls -la res
+          ) 2>&1 | tee res/log.txt
+      - name: Push result branch
+        if: always()
+        run: |
+          ID=${{ steps.job.outputs.id }}
+          mkdir -p res && echo "{\"id\":\"$ID\",\"ok\":${{ job.status == 'success' }}}" > res/result.json
+          cd res && git init -q -b "m/$ID" && git add . \
+            && git -c user.name=render-bot -c user.email=render-bot@users.noreply.github.com commit -qm "matte $ID" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "m/$ID"
