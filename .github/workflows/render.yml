@@ -65,9 +65,23 @@ jobs:
           ID=${{ needs.plan.outputs.id }}
           ffmpeg -v error -i video.mp4 -i parts/audio.aac -map 0:v -map 1:a -c copy -shortest -movflags +faststart "$ID.mp4"
           echo "{\"id\":\"$ID\",\"ok\":true,\"run\":\"${{ github.run_id }}\"}" > "$ID.json"
+          # GitHub refuses files over 100 MB: ship long videos in 90 MB parts (studio-render.sh joins them)
+          if [ $(stat -c%s "$ID.mp4") -gt 95000000 ]; then split -b 90m -d -a 2 "$ID.mp4" "$ID.mp4.part"; rm "$ID.mp4"; fi
       - name: Push result branch
         run: |
           ID=${{ needs.plan.outputs.id }}
-          mkdir res && mv "$ID.mp4" "$ID.json" res/ && cd res && git init -q -b "r/$ID" && git add . \
+          mkdir res && mv "$ID".mp4* "$ID.json" res/ && cd res && git init -q -b "r/$ID" && git add . \
             && git -c user.name=render-bot -c user.email=render-bot@users.noreply.github.com commit -qm "render $ID" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "r/$ID"
+
+  report-failure:
+    needs: [plan, chunk, audio, merge]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Push failure marker
+        run: |
+          ID=${{ needs.plan.outputs.id }}
+          mkdir res && cd res && echo "{\"id\":\"$ID\",\"ok\":false,\"run\":\"${{ github.run_id }}\"}" > "$ID.json" && git init -q -b "r/$ID" && git add . \
+            && git -c user.name=render-bot -c user.email=render-bot@users.noreply.github.com commit -qm "failed $ID" \
             && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "r/$ID"
