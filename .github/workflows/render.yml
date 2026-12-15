@@ -1,0 +1,73 @@
+name: render
+# Push a branch job/<id> containing job.json + src/ + public/ (+ the engine files).
+# Frames are split across N parallel runners, merged with audio, and the MP4 is pushed to r/<id>.
+on:
+  push:
+    branches: ["job/**"]
+permissions:
+  contents: write
+concurrency: { group: "${{ github.ref }}", cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      id: ${{ steps.p.outputs.id }}
+      comp: ${{ steps.p.outputs.comp }}
+      n: ${{ steps.p.outputs.n }}
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "scripts/\njob.json", sparse-checkout-cone-mode: false }
+      - id: p
+        run: node scripts/plan.mjs
+  chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: true
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - name: Fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-color-emoji >/dev/null
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/chunk.mjs job.json ${{ matrix.i }} ${{ needs.plan.outputs.n }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "chunk-${{ matrix.i }}", path: "chunk-${{ matrix.i }}.mp4", retention-days: 1, if-no-files-found: ignore }
+  audio:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/chunk.mjs job.json audio
+      - uses: actions/upload-artifact@v4
+        with: { name: audio, path: audio.aac, retention-days: 1 }
+  merge:
+    needs: [plan, chunk, audio]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, merge-multiple: true }
+      - name: Merge
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          for f in $(ls parts/chunk-*.mp4 | sort -t- -k2 -n); do echo "file '$PWD/$f'" >> list.txt; done
+          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video.mp4
+          ID=${{ needs.plan.outputs.id }}
+          ffmpeg -v error -i video.mp4 -i parts/audio.aac -map 0:v -map 1:a -c copy -shortest -movflags +faststart "$ID.mp4"
+          echo "{\"id\":\"$ID\",\"ok\":true,\"run\":\"${{ github.run_id }}\"}" > "$ID.json"
+      - name: Push result branch
+        run: |
+          ID=${{ needs.plan.outputs.id }}
+          mkdir res && mv "$ID.mp4" "$ID.json" res/ && cd res && git init -q -b "r/$ID" && git add . \
+            && git -c user.name=render-bot -c user.email=render-bot@users.noreply.github.com commit -qm "render $ID" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "r/$ID"

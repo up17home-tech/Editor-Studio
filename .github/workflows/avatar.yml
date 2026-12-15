@@ -1,0 +1,51 @@
+name: avatar
+# Free AI-avatar farm (CPU): push branch avatar/<id> with job.json (+ inputs)
+#   mode "face": SDXL-Turbo portraits from a prompt (several seeds)
+#   mode "talk": SadTalker lip-sync of an image to an audio file
+# Results go to orphan branch a/<id>.
+on:
+  push:
+    branches: ["avatar/**"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - id: job
+        run: |
+          F=job.json
+          echo "file=$F" >> $GITHUB_OUTPUT
+          echo "id=$(jq -r .id "$F" | tr -cd 'a-zA-Z0-9_-')" >> $GITHUB_OUTPUT
+          echo "mode=$(jq -r .mode "$F")" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.10" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            sadtalker-ckpt
+          key: avatar-${{ steps.job.outputs.mode }}-v1
+      - name: Face
+        if: steps.job.outputs.mode == 'face'
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate safetensors
+          mkdir -p res && set -o pipefail && python scripts/avatar_face.py "${{ steps.job.outputs.file }}" res 2>&1 | tee res/log.txt
+      - name: Talk
+        if: steps.job.outputs.mode == 'talk'
+        run: |
+          mkdir -p res
+          set -o pipefail
+          bash scripts/avatar_talk.sh "${{ steps.job.outputs.file }}" res 2>&1 | tee res/log.txt | tail -c 20000
+      - name: Push result branch
+        if: always()
+        run: |
+          mkdir -p res; [ -f res/log.txt ] || echo "failed before job step (setup/cache)" > res/log.txt
+          ID=${{ steps.job.outputs.id }}
+          mkdir -p res && echo "{\"id\":\"$ID\",\"ok\":${{ job.status == 'success' }},\"run\":\"${{ github.run_id }}\"}" > res/result.json
+          cd res && git init -q -b "a/$ID" && git add . \
+            && git -c user.name=render-bot -c user.email=render-bot@users.noreply.github.com commit -qm "avatar $ID" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "a/$ID"
