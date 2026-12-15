@@ -17,7 +17,8 @@ let start = 0, end = composition.durationInFrames - 1;
 if (job.frames) { const [a, b] = String(job.frames).split("-").map(Number); start = a; end = Number.isFinite(b) ? b : a; }
 
 const common = { composition, serveUrl, inputProps, timeoutInMilliseconds: 180000,
-  concurrency: os.cpus().length, logLevel: "info" };
+  concurrency: Number(job.concurrency) || os.cpus().length, logLevel: "info",
+  chromiumOptions: job.gl ? { gl: job.gl } : {} };   // 3D (three.js) jobs: gl "swangle" (CPU WebGL on runners)
 const t0 = Date.now();
 if (idx === "audio") {
   await renderMedia({ ...common, codec: "aac", outputLocation: "audio.aac", frameRange: [start, end] });
