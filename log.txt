@@ -1,0 +1,24 @@
+/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+[transformers] `Siglip2ImageProcessor` requires torchvision (not installed); falling back to `Siglip2ImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `Siglip2ImageProcessorPil` directly to silence this warning.
+/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Fetching 18 files:   0%|          | 0/18 [00:00<?, ?it/s]Fetching 18 files:  50%|█████     | 9/18 [00:00<00:00, 83.76it/s]Fetching 18 files:  89%|████████▉ | 16/18 [00:19<00:00, 83.76it/s]Fetching 18 files:  94%|█████████▍| 17/18 [00:22<00:01,  1.58s/it]Fetching 18 files: 100%|██████████| 18/18 [00:40<00:00,  3.09s/it]Fetching 18 files: 100%|██████████| 18/18 [00:40<00:00,  2.27s/it]
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 3154.42it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [00:00<00:00, 11.55it/s]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+Loading weights:  24%|██▎       | 122/517 [00:00<00:00, 1198.12it/s][A
+Loading weights:  48%|████▊     | 248/517 [00:00<00:00, 1178.32it/s][A
+Loading weights:  73%|███████▎  | 378/517 [00:00<00:00, 1207.91it/s][A
+Loading weights:  97%|█████████▋| 504/517 [00:00<00:00, 1223.16it/s][ALoading weights: 100%|██████████| 517/517 [00:00<00:00, 1240.46it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:00<00:00,  5.15it/s]Loading pipeline components...:  86%|████████▌ | 6/7 [00:03<00:00,  1.21it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:03<00:00,  1.97it/s]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:11<00:33, 11.20s/it] 50%|█████     | 2/4 [00:21<00:21, 10.88s/it] 75%|███████▌  | 3/4 [00:32<00:10, 10.78s/it]100%|██████████| 4/4 [00:43<00:00, 10.79s/it]100%|██████████| 4/4 [00:43<00:00, 10.83s/it]
+seed 4 61.3 s
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:10<00:32, 10.87s/it] 50%|█████     | 2/4 [00:21<00:21, 10.79s/it] 75%|███████▌  | 3/4 [00:32<00:10, 10.80s/it]100%|██████████| 4/4 [00:43<00:00, 10.84s/it]100%|██████████| 4/4 [00:43<00:00, 10.83s/it]
+seed 11 61.3 s
