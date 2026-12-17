@@ -1,0 +1,88 @@
++ which ffmpeg
++ sudo apt-get update -qq
++ sudo apt-get install -y -qq ffmpeg
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ JOB=job.json
+++ realpath -m res
++ OUT=/home/runner/work/Editor-Studio/Editor-Studio/res
++ mkdir -p /home/runner/work/Editor-Studio/Editor-Studio/res
++++ jq -r .image job.json
+++ realpath avatar/inputs/face.png
++ IMG=/home/runner/work/Editor-Studio/Editor-Studio/avatar/inputs/face.png
++++ jq -r .audio job.json
+++ realpath avatar/inputs/vo.wav
++ AUD=/home/runner/work/Editor-Studio/Editor-Studio/avatar/inputs/vo.wav
+++ jq -r '.enhancer // true' job.json
++ ENH=true
++ git clone -q --depth 1 https://github.com/OpenTalker/SadTalker sadtalker
++ pip install -q torch==2.1.2+cpu torchvision==0.16.2+cpu torchaudio==2.1.2+cpu --extra-index-url https://download.pytorch.org/whl/cpu
++ sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
++ df -h /
++ tail -1
+/dev/mapper/cow-root  145G   38G  108G  26% /
++ grep -v -E '^(gradio|numpy)' sadtalker/requirements.txt
++ pip install -q numpy==1.23.4 'setuptools<70' wheel cython
++ pip install -q --no-build-isolation -r req.txt
++ '[' '!' -f sadtalker-ckpt/checkpoints/SadTalker_V0.0.2_256.safetensors ']'
++ mkdir -p sadtalker-ckpt/checkpoints sadtalker-ckpt/gfpgan/weights
++ R=https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc
++ for f in mapping_00109-model.pth.tar mapping_00229-model.pth.tar SadTalker_V0.0.2_256.safetensors SadTalker_V0.0.2_512.safetensors
++ curl -sSL -o sadtalker-ckpt/checkpoints/mapping_00109-model.pth.tar https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/mapping_00109-model.pth.tar
++ for f in mapping_00109-model.pth.tar mapping_00229-model.pth.tar SadTalker_V0.0.2_256.safetensors SadTalker_V0.0.2_512.safetensors
++ curl -sSL -o sadtalker-ckpt/checkpoints/mapping_00229-model.pth.tar https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/mapping_00229-model.pth.tar
++ for f in mapping_00109-model.pth.tar mapping_00229-model.pth.tar SadTalker_V0.0.2_256.safetensors SadTalker_V0.0.2_512.safetensors
++ curl -sSL -o sadtalker-ckpt/checkpoints/SadTalker_V0.0.2_256.safetensors https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/SadTalker_V0.0.2_256.safetensors
++ for f in mapping_00109-model.pth.tar mapping_00229-model.pth.tar SadTalker_V0.0.2_256.safetensors SadTalker_V0.0.2_512.safetensors
++ curl -sSL -o sadtalker-ckpt/checkpoints/SadTalker_V0.0.2_512.safetensors https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/SadTalker_V0.0.2_512.safetensors
++ curl -sSL -o sadtalker-ckpt/gfpgan/weights/alignment_WFLW_4HG.pth https://github.com/xinntao/facexlib/releases/download/v0.1.0/alignment_WFLW_4HG.pth
++ curl -sSL -o sadtalker-ckpt/gfpgan/weights/detection_Resnet50_Final.pth https://github.com/xinntao/facexlib/releases/download/v0.1.0/detection_Resnet50_Final.pth
++ curl -sSL -o sadtalker-ckpt/gfpgan/weights/GFPGANv1.4.pth https://github.com/TencentARC/GFPGAN/releases/download/v1.3.0/GFPGANv1.4.pth
++ curl -sSL -o sadtalker-ckpt/gfpgan/weights/parsing_parsenet.pth https://github.com/xinntao/facexlib/releases/download/v0.2.2/parsing_parsenet.pth
++ ln -sfn /home/runner/work/Editor-Studio/Editor-Studio/sadtalker-ckpt/checkpoints sadtalker/checkpoints
++ ln -sfn /home/runner/work/Editor-Studio/Editor-Studio/sadtalker-ckpt/gfpgan sadtalker/gfpgan
++ cd sadtalker
++ EXTRA=
++ '[' true = true ']'
++ EXTRA='--enhancer gfpgan'
++ python inference.py --driven_audio /home/runner/work/Editor-Studio/Editor-Studio/avatar/inputs/vo.wav --source_image /home/runner/work/Editor-Studio/Editor-Studio/avatar/inputs/face.png --result_dir /home/runner/work/Editor-Studio/Editor-Studio/res/tmp --still --preprocess full --cpu --enhancer gfpgan
+using safetensor as default
+3DMM Extraction for source image
+landmark Det::   0%|          | 0/1 [00:00<?, ?it/s]landmark Det:: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]landmark Det:: 100%|██████████| 1/1 [00:00<00:00,  1.20it/s]
+3DMM Extraction In Video::   0%|          | 0/1 [00:00<?, ?it/s]3DMM Extraction In Video:: 100%|██████████| 1/1 [00:00<00:00, 21.18it/s]
+mel::   0%|          | 0/68 [00:00<?, ?it/s]mel:: 100%|██████████| 68/68 [00:00<00:00, 86769.90it/s]
+audio2exp::   0%|          | 0/7 [00:00<?, ?it/s]audio2exp:: 100%|██████████| 7/7 [00:00<00:00, 95.18it/s]
+Face Renderer::   0%|          | 0/34 [00:00<?, ?it/s]Face Renderer::   3%|▎         | 1/34 [00:08<04:55,  8.97s/it]Face Renderer::   6%|▌         | 2/34 [00:17<04:44,  8.89s/it]Face Renderer::   9%|▉         | 3/34 [00:26<04:34,  8.86s/it]Face Renderer::  12%|█▏        | 4/34 [00:35<04:25,  8.86s/it]Face Renderer::  15%|█▍        | 5/34 [00:44<04:15,  8.82s/it]Face Renderer::  18%|█▊        | 6/34 [00:53<04:07,  8.85s/it]Face Renderer::  21%|██        | 7/34 [01:02<03:59,  8.89s/it]Face Renderer::  24%|██▎       | 8/34 [01:10<03:50,  8.86s/it]Face Renderer::  26%|██▋       | 9/34 [01:19<03:40,  8.81s/it]Face Renderer::  29%|██▉       | 10/34 [01:28<03:30,  8.78s/it]Face Renderer::  32%|███▏      | 11/34 [01:37<03:22,  8.81s/it]Face Renderer::  35%|███▌      | 12/34 [01:45<03:12,  8.77s/it]Face Renderer::  38%|███▊      | 13/34 [01:54<03:02,  8.70s/it]Face Renderer::  41%|████      | 14/34 [02:03<02:53,  8.69s/it]Face Renderer::  44%|████▍     | 15/34 [02:11<02:45,  8.70s/it]Face Renderer::  47%|████▋     | 16/34 [02:20<02:36,  8.68s/it]Face Renderer::  50%|█████     | 17/34 [02:29<02:28,  8.71s/it]Face Renderer::  53%|█████▎    | 18/34 [02:38<02:19,  8.73s/it]Face Renderer::  56%|█████▌    | 19/34 [02:46<02:10,  8.73s/it]Face Renderer::  59%|█████▉    | 20/34 [02:55<02:02,  8.76s/it]Face Renderer::  62%|██████▏   | 21/34 [03:04<01:53,  8.76s/it]Face Renderer::  65%|██████▍   | 22/34 [03:13<01:45,  8.78s/it]Face Renderer::  68%|██████▊   | 23/34 [03:21<01:36,  8.80s/it]Face Renderer::  71%|███████   | 24/34 [03:30<01:27,  8.79s/it]Face Renderer::  74%|███████▎  | 25/34 [03:39<01:19,  8.80s/it]Face Renderer::  76%|███████▋  | 26/34 [03:48<01:10,  8.80s/it]Face Renderer::  79%|███████▉  | 27/34 [03:57<01:01,  8.81s/it]Face Renderer::  82%|████████▏ | 28/34 [04:06<00:53,  8.89s/it]Face Renderer::  85%|████████▌ | 29/34 [04:15<00:44,  8.87s/it]Face Renderer::  88%|████████▊ | 30/34 [04:23<00:35,  8.85s/it]Face Renderer::  91%|█████████ | 31/34 [04:32<00:26,  8.84s/it]Face Renderer::  94%|█████████▍| 32/34 [04:41<00:17,  8.82s/it]Face Renderer::  97%|█████████▋| 33/34 [04:50<00:08,  8.80s/it]Face Renderer:: 100%|██████████| 34/34 [04:59<00:00,  8.81s/it]Face Renderer:: 100%|██████████| 34/34 [04:59<00:00,  8.80s/it]
+OpenCV: FFMPEG: tag 0x5634504d/'MP4V' is not supported with codec id 12 and format 'mp4 / MP4 (MPEG-4 Part 14)'
+OpenCV: FFMPEG: fallback to use tag 0x7634706d/'mp4v'
+The generated video is named /home/runner/work/Editor-Studio/Editor-Studio/res/tmp/2026_12_17_00.26.04/face##vo.mp4
+seamlessClone::   0%|          | 0/68 [00:00<?, ?it/s]seamlessClone::   1%|▏         | 1/68 [00:00<00:07,  9.53it/s]seamlessClone::   4%|▍         | 3/68 [00:00<00:06, 10.24it/s]seamlessClone::   7%|▋         | 5/68 [00:00<00:05, 10.52it/s]seamlessClone::  10%|█         | 7/68 [00:00<00:05, 10.63it/s]seamlessClone::  13%|█▎        | 9/68 [00:00<00:05, 10.72it/s]seamlessClone::  16%|█▌        | 11/68 [00:01<00:05, 10.78it/s]seamlessClone::  19%|█▉        | 13/68 [00:01<00:05, 10.76it/s]seamlessClone::  22%|██▏       | 15/68 [00:01<00:04, 10.81it/s]seamlessClone::  25%|██▌       | 17/68 [00:01<00:04, 10.81it/s]seamlessClone::  28%|██▊       | 19/68 [00:01<00:04, 10.81it/s]seamlessClone::  31%|███       | 21/68 [00:01<00:04, 10.79it/s]seamlessClone::  34%|███▍      | 23/68 [00:02<00:04, 10.78it/s]seamlessClone::  37%|███▋      | 25/68 [00:02<00:04, 10.71it/s]seamlessClone::  40%|███▉      | 27/68 [00:02<00:03, 10.70it/s]seamlessClone::  43%|████▎     | 29/68 [00:02<00:03, 10.73it/s]seamlessClone::  46%|████▌     | 31/68 [00:02<00:03, 10.74it/s]seamlessClone::  49%|████▊     | 33/68 [00:03<00:03, 10.73it/s]seamlessClone::  51%|█████▏    | 35/68 [00:03<00:03, 10.70it/s]seamlessClone::  54%|█████▍    | 37/68 [00:03<00:02, 10.71it/s]seamlessClone::  57%|█████▋    | 39/68 [00:03<00:02, 10.72it/s]seamlessClone::  60%|██████    | 41/68 [00:03<00:02, 10.73it/s]seamlessClone::  63%|██████▎   | 43/68 [00:04<00:02, 10.75it/s]seamlessClone::  66%|██████▌   | 45/68 [00:04<00:02, 10.76it/s]seamlessClone::  69%|██████▉   | 47/68 [00:04<00:01, 10.76it/s]seamlessClone::  72%|███████▏  | 49/68 [00:04<00:01, 10.74it/s]seamlessClone::  75%|███████▌  | 51/68 [00:04<00:01, 10.73it/s]seamlessClone::  78%|███████▊  | 53/68 [00:04<00:01, 10.73it/s]seamlessClone::  81%|████████  | 55/68 [00:05<00:01, 10.75it/s]seamlessClone::  84%|████████▍ | 57/68 [00:05<00:01, 10.74it/s]seamlessClone::  87%|████████▋ | 59/68 [00:05<00:00, 10.74it/s]seamlessClone::  90%|████████▉ | 61/68 [00:05<00:00, 10.74it/s]seamlessClone::  93%|█████████▎| 63/68 [00:05<00:00, 10.76it/s]seamlessClone::  96%|█████████▌| 65/68 [00:06<00:00, 10.76it/s]seamlessClone::  99%|█████████▊| 67/68 [00:06<00:00, 10.77it/s]seamlessClone:: 100%|██████████| 68/68 [00:06<00:00, 10.73it/s]
+The generated video is named /home/runner/work/Editor-Studio/Editor-Studio/res/tmp/2026_12_17_00.26.04/face##vo_full.mp4
+face enhancer....
+Face Enhancer::   0%|          | 0/68 [00:00<?, ?it/s]Face Enhancer::   1%|▏         | 1/68 [00:04<05:24,  4.85s/it]Face Enhancer::   3%|▎         | 2/68 [00:09<05:14,  4.76s/it]Face Enhancer::   4%|▍         | 3/68 [00:13<04:59,  4.62s/it]Face Enhancer::   6%|▌         | 4/68 [00:18<04:56,  4.63s/it]Face Enhancer::   7%|▋         | 5/68 [00:23<04:52,  4.64s/it]Face Enhancer::   9%|▉         | 6/68 [00:27<04:47,  4.64s/it]Face Enhancer::  10%|█         | 7/68 [00:32<04:43,  4.64s/it]Face Enhancer::  12%|█▏        | 8/68 [00:37<04:38,  4.65s/it]Face Enhancer::  13%|█▎        | 9/68 [00:41<04:34,  4.65s/it]Face Enhancer::  15%|█▍        | 10/68 [00:46<04:30,  4.66s/it]Face Enhancer::  16%|█▌        | 11/68 [00:51<04:26,  4.67s/it]Face Enhancer::  18%|█▊        | 12/68 [00:55<04:21,  4.67s/it]Face Enhancer::  19%|█▉        | 13/68 [01:00<04:16,  4.67s/it]Face Enhancer::  21%|██        | 14/68 [01:05<04:11,  4.67s/it]Face Enhancer::  22%|██▏       | 15/68 [01:09<04:07,  4.67s/it]Face Enhancer::  24%|██▎       | 16/68 [01:14<04:03,  4.68s/it]Face Enhancer::  25%|██▌       | 17/68 [01:19<03:59,  4.70s/it]Face Enhancer::  26%|██▋       | 18/68 [01:24<03:56,  4.72s/it]Face Enhancer::  28%|██▊       | 19/68 [01:28<03:51,  4.73s/it]Face Enhancer::  29%|██▉       | 20/68 [01:33<03:46,  4.71s/it]Face Enhancer::  31%|███       | 21/68 [01:38<03:41,  4.71s/it]Face Enhancer::  32%|███▏      | 22/68 [01:42<03:36,  4.70s/it]Face Enhancer::  34%|███▍      | 23/68 [01:47<03:31,  4.71s/it]Face Enhancer::  35%|███▌      | 24/68 [01:52<03:26,  4.70s/it]Face Enhancer::  37%|███▋      | 25/68 [01:57<03:21,  4.70s/it]Face Enhancer::  38%|███▊      | 26/68 [02:01<03:17,  4.69s/it]Face Enhancer::  40%|███▉      | 27/68 [02:06<03:12,  4.70s/it]Face Enhancer::  41%|████      | 28/68 [02:11<03:08,  4.71s/it]Face Enhancer::  43%|████▎     | 29/68 [02:15<03:04,  4.72s/it]Face Enhancer::  44%|████▍     | 30/68 [02:20<02:58,  4.71s/it]Face Enhancer::  46%|████▌     | 31/68 [02:25<02:50,  4.62s/it]Face Enhancer::  47%|████▋     | 32/68 [02:29<02:47,  4.64s/it]Face Enhancer::  49%|████▊     | 33/68 [02:34<02:43,  4.66s/it]Face Enhancer::  50%|█████     | 34/68 [02:39<02:38,  4.66s/it]Face Enhancer::  51%|█████▏    | 35/68 [02:43<02:34,  4.67s/it]Face Enhancer::  53%|█████▎    | 36/68 [02:48<02:28,  4.65s/it]Face Enhancer::  54%|█████▍    | 37/68 [02:53<02:24,  4.65s/it]Face Enhancer::  56%|█████▌    | 38/68 [02:57<02:19,  4.65s/it]Face Enhancer::  57%|█████▋    | 39/68 [03:02<02:14,  4.65s/it]Face Enhancer::  59%|█████▉    | 40/68 [03:06<02:08,  4.60s/it]Face Enhancer::  60%|██████    | 41/68 [03:11<02:04,  4.62s/it]Face Enhancer::  62%|██████▏   | 42/68 [03:16<02:00,  4.62s/it]Face Enhancer::  63%|██████▎   | 43/68 [03:20<01:56,  4.65s/it]Face Enhancer::  65%|██████▍   | 44/68 [03:25<01:51,  4.64s/it]Face Enhancer::  66%|██████▌   | 45/68 [03:30<01:46,  4.64s/it]Face Enhancer::  68%|██████▊   | 46/68 [03:34<01:41,  4.63s/it]Face Enhancer::  69%|██████▉   | 47/68 [03:39<01:37,  4.65s/it]Face Enhancer::  71%|███████   | 48/68 [03:44<01:33,  4.66s/it]Face Enhancer::  72%|███████▏  | 49/68 [03:48<01:28,  4.65s/it]Face Enhancer::  74%|███████▎  | 50/68 [03:53<01:23,  4.66s/it]Face Enhancer::  75%|███████▌  | 51/68 [03:58<01:19,  4.67s/it]Face Enhancer::  76%|███████▋  | 52/68 [04:02<01:14,  4.67s/it]Face Enhancer::  78%|███████▊  | 53/68 [04:07<01:10,  4.67s/it]Face Enhancer::  79%|███████▉  | 54/68 [04:12<01:05,  4.67s/it]Face Enhancer::  81%|████████  | 55/68 [04:16<01:00,  4.69s/it]Face Enhancer::  82%|████████▏ | 56/68 [04:21<00:56,  4.71s/it]Face Enhancer::  84%|████████▍ | 57/68 [04:26<00:51,  4.69s/it]Face Enhancer::  85%|████████▌ | 58/68 [04:30<00:46,  4.70s/it]Face Enhancer::  87%|████████▋ | 59/68 [04:35<00:42,  4.69s/it]Face Enhancer::  88%|████████▊ | 60/68 [04:40<00:37,  4.69s/it]Face Enhancer::  90%|████████▉ | 61/68 [04:45<00:32,  4.71s/it]Face Enhancer::  91%|█████████ | 62/68 [04:49<00:28,  4.71s/it]Face Enhancer::  93%|█████████▎| 63/68 [04:54<00:23,  4.70s/it]Face Enhancer::  94%|█████████▍| 64/68 [04:59<00:18,  4.70s/it]Face Enhancer::  96%|█████████▌| 65/68 [05:03<00:14,  4.69s/it]Face Enhancer::  97%|█████████▋| 66/68 [05:08<00:09,  4.68s/it]Face Enhancer::  99%|█████████▊| 67/68 [05:13<00:04,  4.66s/it]Face Enhancer:: 100%|██████████| 68/68 [05:17<00:00,  4.66s/it]Face Enhancer:: 100%|██████████| 68/68 [05:17<00:00,  4.67s/it]
+The generated video is named /home/runner/work/Editor-Studio/Editor-Studio/res/tmp/2026_12_17_00.26.04/face##vo_enhanced.mp4
+The generated video is named: /home/runner/work/Editor-Studio/Editor-Studio/res/tmp/2026_12_17_00.26.04.mp4
+
+real	10m43.490s
+user	17m2.799s
+sys	3m56.184s
+++ find /home/runner/work/Editor-Studio/Editor-Studio/res/tmp -name '*.mp4'
+++ sort
+++ tail -1
++ mv /home/runner/work/Editor-Studio/Editor-Studio/res/tmp/2026_12_17_00.26.04.mp4 /home/runner/work/Editor-Studio/Editor-Studio/res/talk.mp4
++ rm -rf /home/runner/work/Editor-Studio/Editor-Studio/res/tmp
++ ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact /home/runner/work/Editor-Studio/Editor-Studio/res/talk.mp4
+stream|codec_type=video|width=1152|height=2048
+stream|codec_type=audio
+format|duration=2.720000
