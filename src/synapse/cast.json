@@ -1,0 +1,84 @@
+{
+ "narrator": {
+  "voice": "en-US-GuyNeural",
+  "rate": "-4%",
+  "pitch": "-2Hz"
+ },
+ "cast": [
+  {
+   "id": "max",
+   "name": "Max",
+   "color": "#2f6fe0",
+   "accent": "#ff8a3d",
+   "head": "cap",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+4%"
+  },
+  {
+   "id": "lily",
+   "name": "Lily",
+   "color": "#ef5a7a",
+   "accent": "#7a3b2e",
+   "head": "bun",
+   "voice": "en-US-AvaNeural",
+   "rate": "+4%"
+  },
+  {
+   "id": "gus",
+   "name": "Gus",
+   "color": "#3fae5a",
+   "accent": "#2b2b2b",
+   "head": "glasses",
+   "voice": "en-US-EricNeural",
+   "pitch": "+6Hz",
+   "rate": "+8%"
+  },
+  {
+   "id": "ray",
+   "name": "Grandpa Ray",
+   "color": "#8d909c",
+   "accent": "#f2f2f2",
+   "head": "mustache",
+   "voice": "en-GB-ThomasNeural",
+   "pitch": "-6Hz",
+   "rate": "-8%"
+  },
+  {
+   "id": "rex",
+   "name": "Rex",
+   "color": "#d63a3a",
+   "accent": "#2a2a2a",
+   "head": "spiky",
+   "voice": "en-US-ChristopherNeural",
+   "rate": "+2%"
+  },
+  {
+   "id": "mia",
+   "name": "Mia",
+   "color": "#8e5bd6",
+   "accent": "#ff7eb6",
+   "head": "pigtails",
+   "voice": "en-US-AnaNeural",
+   "rate": "+6%",
+   "scale": 0.78
+  },
+  {
+   "id": "rosa",
+   "name": "Mom",
+   "color": "#1fa39a",
+   "accent": "#6b3f2a",
+   "head": "bun",
+   "torso": "skirt",
+   "voice": "en-US-MichelleNeural"
+  },
+  {
+   "id": "bolt",
+   "name": "Mr. Bolt",
+   "color": "#2c3e66",
+   "accent": "#f4c20d",
+   "torso": "tie",
+   "voice": "en-US-RogerNeural",
+   "pitch": "-4Hz"
+  }
+ ]
+}

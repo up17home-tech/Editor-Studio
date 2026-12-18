@@ -1,0 +1,112 @@
+{
+  "brand": "LeadPilot",
+  "hero": {
+    "tag": "HOOK",
+    "tagRight": "AI AUTOMATION",
+    "kicker": "AI AUTOMATION SE BUSINESS GROW",
+    "title": "Business grow karna\nhara ho gaya hai",
+    "sub": "Manual follow-up, missed calls, no booking system — leads slip away daily.",
+    "pills": ["Lead Capture", "WhatsApp AI", "Auto Calendar", "Social Posts", "Review Mgmt", "Invoice Flow"],
+    "stats": [
+      { "value": "20+", "label": "Daily Leads" },
+      { "value": "0", "label": "Manual Work" },
+      { "value": "24×7", "label": "Auto Ops" }
+    ],
+    "caption": ["business grow karna", "ek baar system", "set ho jaye"]
+  },
+  "chapters": [
+    {
+      "no": "01",
+      "tag": "PROBLEM",
+      "title": "Manual work\nkills conversions",
+      "sub": "Missed calls, slow replies and no booking system lose clients daily.",
+      "accent": "#3B82F6",
+      "rows": [
+        { "icon": "phone", "label": "Missed calls daily" },
+        { "icon": "calendar", "label": "No auto booking" },
+        { "icon": "chat", "label": "Manual WhatsApp replies" },
+        { "icon": "file", "label": "Scattered lead data" },
+        { "icon": "clock", "label": "Slow follow-up" }
+      ],
+      "metric": { "value": "80%", "label": "Leads Lost", "note": "Without automation" },
+      "caption": ["leads aate hain", "par system nahi", "saare gir jaate"]
+    },
+    {
+      "no": "02",
+      "tag": "SOLUTION",
+      "title": "AI automation\nhandles everything",
+      "sub": "WhatsApp AI, auto booking, social posts and email replies — all in one flow.",
+      "accent": "#F59E0B",
+      "rows": [
+        { "icon": "chat", "label": "WhatsApp AI replies" },
+        { "icon": "calendar", "label": "Auto booking slots" },
+        { "icon": "camera", "label": "AI social posts" },
+        { "icon": "mail", "label": "Email auto-reply" },
+        { "icon": "clock", "label": "24×7 auto ops" }
+      ],
+      "metric": { "value": "<1 min", "label": "Lead to CRM", "note": "Zero manual entry" },
+      "caption": ["whatsapp ai jawab", "booking auto ho", "sab chalta chupchap"]
+    },
+    {
+      "no": "03",
+      "tag": "PROOF",
+      "title": "20+ leads daily\nzero manual work",
+      "sub": "Clients get enquiries while they sleep — auto follow-up closes the loop.",
+      "accent": "#8B5CF6",
+      "rows": [
+        { "icon": "target", "label": "Leads auto-scored" },
+        { "icon": "check", "label": "Auto follow-up" },
+        { "icon": "user", "label": "Client calendar" },
+        { "icon": "share", "label": "Multi-platform" },
+        { "icon": "clock", "label": "Zero manual work" }
+      ],
+      "metric": { "value": "20+", "label": "Daily Leads", "note": "Auto follow-up" },
+      "caption": ["diner raat leads", "auto close ho", "kuch nahi karna"]
+    },
+    {
+      "no": "04",
+      "tag": "OFFER",
+      "title": "Free audit +\n7 day setup",
+      "sub": "Get a custom n8n blueprint for your business — zero code, no client keys.",
+      "accent": "#14B8A6",
+      "rows": [
+        { "icon": "pin", "label": "Custom blueprint" },
+        { "icon": "gear", "label": "n8n workflow" },
+        { "icon": "bell", "label": "Reminders on" },
+        { "icon": "play", "label": "One-tap approve" },
+        { "icon": "user", "label": "Team handover" }
+      ],
+      "metric": { "value": "Free", "label": "1-Page Audit", "note": "7 day setup" },
+      "caption": ["free audit lo", "7 din mein setup", "zero manual kaam"]
+    },
+    {
+      "no": "05",
+      "tag": "BEHIND SCENES",
+      "title": "We build,\nyou approve",
+      "sub": "Your custom workflow ready in days — you tap once, it goes live.",
+      "accent": "#10B981",
+      "rows": [
+        { "icon": "user", "label": "We build workflow" },
+        { "icon": "check", "label": "You tap approve" },
+        { "icon": "gear", "label": "Zero client keys" },
+        { "icon": "arrow", "label": "Goes live fast" },
+        { "icon": "bell", "label": "Support always" }
+      ],
+      "metric": { "value": "Days", "label": "Build Time", "note": "You approve" },
+      "caption": ["ek baar build", "aap sirf approve karo", "madad se aapke"]
+    }
+  ],
+  "outro": {
+    "tagLeft": "YOUR TURN",
+    "tagRight": "7 DAY SETUP",
+    "title": "Start your\nautomation today",
+    "sub": "Book a free 15-min strategy call for your business automation blueprint.",
+    "bullets": [
+      "Lead capture + WhatsApp AI",
+      "Social posts + review mgmt",
+      "Zero code, no client keys"
+    ],
+    "cta": "DM 'AUTO' now",
+    "caption": ["ek baar build", "aap sirf approve karo", "madad se aapke"]
+  }
+}

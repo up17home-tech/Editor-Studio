@@ -1,0 +1,12 @@
+happy|Easy Lemon|ok|126.380408
+mystery|Investigations|ok|93.544490
+sneaky|Sneaky Snitch|ok|136.620408
+epic|Heroic Age|ok|97.462857
+sad|Heartbreaking|ok|96.048005
+calm|Carefree|ok|205.139592
+tense|Ossuary 6 - Air|ok|250.070204
+night|Bossa Antigua|ok|283.350204
+comedy|Fluffing a Duck|ok|67.368005
+comedy2|Monkeys Spinning Monkeys|ok|125.074286
+adventure|Hyperfun|ok|233.325714
+warm|Wallpaper|ok|220.055510
