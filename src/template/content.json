@@ -1,0 +1,150 @@
+{
+  "brand": "LeadPilot",
+  "hero": {
+    "brand": "LeadPilot",
+    "tag": "WHATSAPP CRM",
+    "tagRight": "AUTO SYNC",
+    "kicker": "Chats se lead, bina copy-paste",
+    "title": "WhatsApp chat\nseedha CRM mein",
+    "sub": "LeadPilot har enquiry ko pakadta hai aur lead card khud bana deta hai.",
+    "pills": [
+      "WhatsApp",
+      "Auto Lead",
+      "CRM Sync",
+      "Hinglish",
+      "Fast Reply",
+      "Site Visit"
+    ],
+    "stats": [
+      {
+        "value": "10x",
+        "label": "faster capture"
+      },
+      {
+        "value": "0",
+        "label": "manual entry"
+      },
+      {
+        "value": "24/7",
+        "label": "lead desk"
+      }
+    ],
+    "caption": [
+      "chat aaya",
+      "lead bana",
+      "kaam set"
+    ]
+  },
+  "chapters": [
+    {
+      "no": "01",
+      "tag": "CAPTURE",
+      "title": "Message aate hi\nlead pakdo",
+      "sub": "Customer ka WhatsApp message turant LeadPilot desk mein land karta hai.",
+      "accent": "#0EA57E",
+      "rows": [
+        {
+          "icon": "chat",
+          "label": "Incoming WhatsApp enquiry"
+        },
+        {
+          "icon": "user",
+          "label": "Name aur need auto-read"
+        },
+        {
+          "icon": "bolt",
+          "label": "Instant lead capture"
+        }
+      ],
+      "metric": {
+        "value": "3s",
+        "label": "reply start time",
+        "note": "real-time"
+      },
+      "caption": [
+        "enquiry aayi",
+        "bot ne pakdi",
+        "miss kuch nahi"
+      ]
+    },
+    {
+      "no": "02",
+      "tag": "QUALIFY",
+      "title": "Sawal pucho,\ndetails nikalo",
+      "sub": "Bot Hinglish mein sector, budget aur visit time jaise details confirm karta hai.",
+      "accent": "#374151",
+      "rows": [
+        {
+          "icon": "search",
+          "label": "Sector preference poochho"
+        },
+        {
+          "icon": "calendar",
+          "label": "Site visit slot confirm"
+        },
+        {
+          "icon": "check",
+          "label": "Clean details milti hain"
+        }
+      ],
+      "metric": {
+        "value": "100%",
+        "label": "structured info",
+        "note": "no chaos"
+      },
+      "caption": [
+        "seedha sawal",
+        "clear jawab",
+        "lead ready"
+      ]
+    },
+    {
+      "no": "03",
+      "tag": "SYNC",
+      "title": "CRM card\nkhud ban jaaye",
+      "sub": "Chat se nikli details seedha CRM lead card mein sync ho jaati hain.",
+      "accent": "#6B7280",
+      "rows": [
+        {
+          "icon": "file",
+          "label": "Lead card auto-created"
+        },
+        {
+          "icon": "layers",
+          "label": "Fields neatly mapped"
+        },
+        {
+          "icon": "check",
+          "label": "Synced from WhatsApp"
+        }
+      ],
+      "metric": {
+        "value": "1",
+        "label": "click to follow up",
+        "note": "team ready"
+      },
+      "caption": [
+        "card bana",
+        "crm sync",
+        "team ko mila"
+      ]
+    }
+  ],
+  "outro": {
+    "tagLeft": "LEADPILOT",
+    "tagRight": "DEMO READY",
+    "title": "Har WhatsApp chat\nbanegi real lead",
+    "sub": "LeadPilot se replies fast, records clean, aur follow-ups on time rehte hain.",
+    "bullets": [
+      "WhatsApp enquiries se auto lead capture",
+      "Hinglish bot details confirm karta hai",
+      "CRM card turant sync ho jaata hai"
+    ],
+    "cta": "Book a Demo",
+    "caption": [
+      "chat se shuru",
+      "crm tak pahuche",
+      "ab demo lo"
+    ]
+  }
+}

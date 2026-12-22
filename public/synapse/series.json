@@ -1,0 +1,44 @@
+{
+ "episodes": [
+  {
+   "id": "ep001",
+   "number": 1,
+   "title": "The Robot Who Lost His Way",
+   "logline": "Max finds a tiny lost robot in the park. To get Pip home, he and his friends must outrun a bully, crack a 20-year-old clue, and face the strictest teacher in Synapse City.",
+   "cliffhanger": "Pip receives a distress signal from another helper bot deep under the city.",
+   "created": "2026-12-15T12:40:00Z",
+   "videoId": "tix-5BvTszo",
+   "url": "https://youtu.be/tix-5BvTszo",
+   "published": "2026-12-15T13:39:18.266Z"
+  },
+  {
+   "id": "ep002",
+   "number": 2,
+   "title": "The Ghost in the Machine",
+   "logline": "Max and his friends follow a mysterious distress signal into the school's forgotten basement, only to find a 'ghost' that isn't what it seems.",
+   "cliffhanger": "As the friends celebrate their victory, a mysterious black van parks across the street, and a gloved hand marks Max's house on a digital map.",
+   "created": "2026-12-18T12:07:49.579Z",
+   "videoId": "mwRmsz_eByU",
+   "url": "https://youtu.be/mwRmsz_eByU",
+   "published": "2026-12-18T12:29:40.923Z"
+  },
+  {
+   "id": "ep003",
+   "number": 3,
+   "format": "aibrief",
+   "title": "OpenAI Paused Its AI Agents After They Held a Wedding",
+   "logline": "OpenAI paused an experimental model after its agents put off work for a virtual wedding. OpenAI also opened Voyager, an invite-only program with a new model called GPT-Ada, and the Financial Times reports that Anthropic expects self-improving AI as early as next summer. Then we build a content workflow with guardrails for a small agency.",
+   "cliffhanger": "",
+   "created": "2026-12-22T12:07:29.899Z",
+   "heldVideoIds": [
+    "ZTZ3gupDNK0",
+    "RBtJ33gnBaw"
+   ],
+   "videoId": "RhbF1k3oAbc",
+   "url": "https://youtu.be/RhbF1k3oAbc",
+   "published": "2026-12-22T13:37:15.189Z",
+   "shortId": "YNSltnHR1oM",
+   "shortUrl": "https://youtube.com/shorts/YNSltnHR1oM"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "cta": "Get a free demo at LeadPilot A I Agency dot in.",
+  "intro": "Want more qualified leads, without spamming anyone? In the next few minutes, I'll show you the complete A I lead generation system we build for businesses.",
+  "outro": "That's the full system. You approve, we automate. Get a free demo at LeadPilot A I Agency dot in.",
+  "videos": [
+    { "img": 8, "title": "AI Lead Generation in 5 Steps", "hook": "AI lead generation in 5 steps", "segs": [
+      [[0,0,1,1], "Here's A I powered lead generation and outreach, in five steps."],
+      [[0.02,0.34,0.39,0.37], "First, find businesses in your target area. Then qualify and score them."],
+      [[0.43,0.34,0.36,0.37], "Next, A I writes a personal draft, and you approve it."],
+      [[0.8,0.34,0.19,0.37], "Finally, we track sends, replies and opt outs."],
+      [[0.02,0.71,0.96,0.21], "Less manual research. More personal outreach."]
+    ]},
+    { "img": 7, "title": "How AI Finds Your Next Customers", "hook": "How AI finds your next customers", "segs": [
+      [[0,0,1,1], "Here's how we find potential customers for you."],
+      [[0.01,0.17,0.19,0.53], "You pick the industry and the city."],
+      [[0.2,0.17,0.2,0.53], "We search permitted sources, like the Google Maps A P I and public websites."],
+      [[0.405,0.17,0.375,0.53], "We collect public business details, and verify them."],
+      [[0.785,0.17,0.21,0.53], "Then the right prospects are saved, with a quality score. We never invent contact details."]
+    ]},
+    { "img": 6, "title": "Quality Leads, Not Just More Leads", "hook": "Quality leads, not just more leads", "segs": [
+      [[0,0,1,1], "A thousand leads mean nothing if they're the wrong ones."],
+      [[0.02,0.2,0.96,0.18], "We remove duplicates, check each website, and match your industry and location."],
+      [[0.015,0.39,0.74,0.44], "Every lead gets a quality score, so you see the best ones first."],
+      [[0.765,0.39,0.225,0.44], "And a human can always review the score."],
+      [[0.01,0.84,0.98,0.14], "It works for dentists, stores, restaurants and real estate agencies."]
+    ]},
+    { "img": 5, "title": "How AI Writes a Personal Cold Email", "hook": "How AI writes a personal email", "segs": [
+      [[0,0,1,1], "Here's how A I writes a personal email for every lead."],
+      [[0.01,0.19,0.29,0.55], "First, it reads the business profile from trusted sources."],
+      [[0.3,0.19,0.29,0.55], "Then it finds the right opportunity, like a chatbot for reservations."],
+      [[0.595,0.19,0.4,0.55], "It writes a short, personal email, and saves it as a draft for your approval."],
+      [[0.01,0.75,0.98,0.14], "Verify, match, write, check, and save for review."]
+    ]},
+    { "img": 4, "title": "AI Writes the Emails. You Approve Them.", "hook": "AI writes. You approve.", "segs": [
+      [[0,0,1,1], "A I prepares the drafts. You stay in control."],
+      [[0.01,0.18,0.98,0.17], "A I creates a draft. You review it, approve or reject, and only approved emails go out."],
+      [[0.11,0.35,0.63,0.49], "Every draft waits in an approval queue. Edit, approve or reject in one click."],
+      [[0.74,0.35,0.25,0.49], "Plus a daily sending limit, and duplicate and unsubscribe checks."]
+    ]},
+    { "img": 2, "title": "Track Every Lead, Email and Reply", "hook": "Every lead. Every email. Every reply.", "segs": [
+      [[0,0,1,1], "This is the dashboard you get."],
+      [[0.15,0.26,0.58,0.18], "Leads found, qualified leads, drafts waiting, emails sent and replies, in one view."],
+      [[0.15,0.45,0.58,0.23], "See the trend over time, and lead quality at a glance."],
+      [[0.48,0.67,0.25,0.22], "Daily sending caps keep your domain safe."],
+      [[0.74,0.19,0.25,0.67], "With restricted access, encrypted keys, opt out handling, and an emergency stop switch."]
+    ]},
+    { "img": 3, "title": "What We Need to Start Your Lead Gen System", "hook": "What we need from you", "segs": [
+      [[0,0,1,1], "Getting started takes just a few details."],
+      [[0.015,0.2,0.4,0.67], "Your business name, target industry and cities, your ideal customer, and who approves the emails."],
+      [[0.42,0.2,0.33,0.67], "Website, logo and C R M are optional. We can add them later."],
+      [[0.755,0.2,0.235,0.67], "And never send passwords in chat. We use secure access only."]
+    ]},
+    { "img": 1, "title": "Your Lead Generation, Managed for You", "hook": "Your lead gen, managed for you", "segs": [
+      [[0,0,1,1], "We build your lead generation system, and run it for you."],
+      [[0.015,0.2,0.36,0.51], "Workflow setup, lead sources, data cleaning, A I drafts and human approval."],
+      [[0.63,0.2,0.36,0.51], "You get clean prospect records, personal drafts, controlled sending and activity logs."],
+      [[0.015,0.73,0.7,0.16], "Four steps. Discovery, setup, testing, then go live."]
+    ]},
+    { "img": 11, "title": "Inside Our AI Lead Gen System (n8n)", "hook": "Inside our AI lead gen system", "segs": [
+      [[0,0,1,1], "This is our automated lead generation and outreach system."],
+      [[0.01,0.13,0.98,0.35], "Six stages, from finding leads to tracking every reply."],
+      [[0.01,0.49,0.46,0.42], "It's built node by node in N 8 N. Sending stays off until testing passes."],
+      [[0.475,0.49,0.26,0.42], "From you, we only need business details and email access."],
+      [[0.74,0.49,0.25,0.42], "Everything else is fully managed by us."]
+    ]},
+    { "img": 9, "title": "The Full AI Lead Gen Agent in 8 Slides", "hook": "The full system in 8 slides", "segs": [
+      [[0,0,1,1], "Here's the complete lead generation agent, in eight slides."],
+      [[0.25,0,0.25,0.52], "Find leads, filter, research and draft, human approval, limited sending, and reports."],
+      [[0.5,0,0.25,0.52], "It runs in N 8 N, with a Postgres database and an A I model."],
+      [[0,0.52,0.25,0.48], "Each client's data is kept separate."],
+      [[0.25,0.52,0.25,0.48], "Emails can be written in English or Hindi."],
+      [[0.5,0.52,0.25,0.48], "With an approval flow, audit logs, and a kill switch."]
+    ]}
+  ]
+}

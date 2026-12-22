@@ -1,0 +1,96 @@
+{
+  "brand": "LeadPilot",
+  "hero": {
+    "tag": "13 WORKFLOWS",
+    "tagRight": "DONE FOR YOU",
+    "kicker": "Real Estate Automation Delhi NCR",
+    "title": "20+ enquiries daily\nbut zero system to close",
+    "sub": "Manual follow-ups drop leads, missed calls lose deals, no calendar sync.",
+    "pills": ["Lead Capture", "WhatsApp AI", "Auto Calendar", "Social Posts", "Review Mgmt", "Invoice Flow"],
+    "stats": [
+      { "value": "20+", "label": "Daily Leads" },
+      { "value": "0", "label": "Manual Work" },
+      { "value": "24/7", "label": "Auto Ops" }
+    ],
+    "caption": ["enquiries bahut", "par system nahi", "leads gir rahe"]
+  },
+  "chapters": [
+    {
+      "no": "01",
+      "tag": "PAIN POINT",
+      "title": "Manual listing\ndrops 80% leads",
+      "sub": "No auto booking, missed calls, scattered follow-ups kill conversions.",
+      "accent": "#3B82F6",
+      "rows": [
+        { "icon": "phone", "label": "Missed calls daily" },
+        { "icon": "calendar", "label": "No auto booking" },
+        { "icon": "chat", "label": "Manual WhatsApp replies" },
+        { "icon": "file", "label": "Scattered lead data" },
+        { "icon": "clock", "label": "Slow follow-up" }
+      ],
+      "metric": { "value": "80%", "label": "Leads Dropped", "note": "Without automation" },
+      "caption": ["missed calls", "manual kaam", "leads waste ho rahe"]
+    },
+    {
+      "no": "02",
+      "tag": "LEAD CAPTURE",
+      "title": "Auto capture leads\nfrom every source",
+      "sub": "Forms, calls, WhatsApp → instant CRM entry, scored & assigned.",
+      "accent": "#F59E0B",
+      "rows": [
+        { "icon": "target", "label": "Web form auto-sync" },
+        { "icon": "chat", "label": "WhatsApp AI replies" },
+        { "icon": "phone", "label": "Call logging auto" },
+        { "icon": "mail", "label": "Email parsing" },
+        { "icon": "pin", "label": "Geo-tagged leads" }
+      ],
+      "metric": { "value": "<1 min", "label": "Lead to CRM", "note": "Zero manual entry" },
+      "caption": ["leads khud aate", "crm mein", "bina haath lagaye"]
+    },
+    {
+      "no": "03",
+      "tag": "AUTO BOOKING",
+      "title": "Clients book slots\nzero no-shows",
+      "sub": "WhatsApp confirms, reminds, reschedules — calendar stays full.",
+      "accent": "#8B5CF6",
+      "rows": [
+        { "icon": "calendar", "label": "Slot selection bot" },
+        { "icon": "bell", "label": "Auto reminders" },
+        { "icon": "arrow", "label": "Easy reschedule" },
+        { "icon": "check", "label": "Confirmations sync" },
+        { "icon": "user", "label": "Team calendar view" }
+      ],
+      "metric": { "value": "0", "label": "No-shows", "note": "Auto reminders" },
+      "caption": ["slot book karo", "reminder jata", "no-show khatam"]
+    },
+    {
+      "no": "04",
+      "tag": "SOCIAL AUTO",
+      "title": "Property posts\ndraft, approve, schedule",
+      "sub": "AI writes listings, you tap once, posts go live everywhere.",
+      "accent": "#14B8A6",
+      "rows": [
+        { "icon": "camera", "label": "AI listing writer" },
+        { "icon": "sparkle", "label": "Image auto-pick" },
+        { "icon": "play", "label": "One-tap approve" },
+        { "icon": "share", "label": "Multi-platform post" },
+        { "icon": "clock", "label": "Best-time schedule" }
+      ],
+      "metric": { "value": "5 min", "label": "Post ready", "note": "vs 2 hours manual" },
+      "caption": ["post likhta ai", "ek tap approve", "sab platform pe"]
+    }
+  ],
+  "outro": {
+    "tagLeft": "YOUR TURN",
+    "tagRight": "7 DAY SETUP",
+    "title": "Free 1-page audit\n15-min strategy call",
+    "sub": "Get your custom n8n automation blueprint for Delhi NCR real estate.",
+    "bullets": [
+      "Lead capture + WhatsApp AI + Calendar",
+      "Social content pipeline included",
+      "Zero code, zero client keys needed"
+    ],
+    "cta": "DM 'AUTOMATE' now",
+    "caption": ["free audit lo", "15 min call", "link bio mein"]
+  }
+}

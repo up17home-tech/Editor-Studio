@@ -1,0 +1,1488 @@
+{
+ "id": "ep001",
+ "number": 1,
+ "title": "The Robot Who Lost His Way",
+ "folder": "synapse/ep001",
+ "guests": [
+  {
+   "id": "pip",
+   "name": "Pip",
+   "color": "#b9c6d2",
+   "accent": "#36c2ff",
+   "head": "headphones",
+   "voice": "en-US-JennyNeural",
+   "pitch": "+28Hz",
+   "rate": "+8%",
+   "scale": 0.62
+  }
+ ],
+ "scenes": [
+  {
+   "set": "park",
+   "tod": "day",
+   "music": "calm",
+   "place": {
+    "max": [
+     -4.5,
+     1.2,
+     90
+    ],
+    "lily": [
+     3.2,
+     0.4,
+     -30
+    ],
+    "pip": [
+     -1.6,
+     -0.6,
+     0
+    ],
+    "rex": [
+     9.5,
+     0.8,
+     -90
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Synapse City. A town where the mornings are bright, the coffee is strong, and strange things happen to people who are curious.",
+     "acts": {
+      "max": "run",
+      "pip": "scared"
+     },
+     "moves": {
+      "max": [
+       -2.6,
+       1.0
+      ]
+     },
+     "cam": "wide"
+    },
+    {
+     "who": "narrator",
+     "text": "And nobody in this town was more curious than Max.",
+     "acts": {
+      "max": "idle"
+     },
+     "cam": "medium:max"
+    },
+    {
+     "who": "max",
+     "text": "Okay, three more laps and then breakfast. Easy. Totally easy.",
+     "acts": {
+      "max": "talk"
+     },
+     "exprs": {
+      "max": "happy"
+     },
+     "cam": "close:max"
+    },
+    {
+     "who": "narrator",
+     "text": "But then, behind the old park bench, something made a sound.",
+     "acts": {
+      "max": "lookAround"
+     },
+     "exprs": {
+      "max": "surprised"
+     },
+     "sfx": "uiPop",
+     "cam": "wide"
+    },
+    {
+     "who": "pip",
+     "text": "Pip. Pip pip.",
+     "acts": {
+      "pip": "scared"
+     },
+     "cam": "low:pip"
+    },
+    {
+     "who": "max",
+     "text": "Hello? Is somebody there?",
+     "acts": {
+      "max": "sneak"
+     },
+     "moves": {
+      "max": [
+       -2.4,
+       0.2
+      ]
+     },
+     "cam": "track:max"
+    },
+    {
+     "who": "narrator",
+     "text": "It was small. It was shiny. And it was shaking like a leaf in the wind.",
+     "cam": "two:max,pip"
+    },
+    {
+     "who": "max",
+     "text": "Whoa. You're a robot! A real, tiny robot!",
+     "acts": {
+      "max": "shocked"
+     },
+     "exprs": {
+      "max": "surprised"
+     },
+     "sfx": "boom",
+     "cam": "close:max"
+    },
+    {
+     "who": "pip",
+     "text": "Pip?",
+     "acts": {
+      "pip": "think"
+     },
+     "exprs": {
+      "pip": "scared"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "max",
+     "text": "Hey, hey. It's okay. I'm not going to hurt you. My name is Max.",
+     "acts": {
+      "max": "kneel"
+     },
+     "exprs": {
+      "max": "happy"
+     },
+     "cam": "two:max,pip"
+    },
+    {
+     "who": "max",
+     "text": "Lily! Lily, come here! You have to see this!",
+     "acts": {
+      "max": "wave"
+     },
+     "cam": "medium:max"
+    },
+    {
+     "who": "lily",
+     "text": "Max, if this is another frog wearing a hat, I'm going home.",
+     "moves": {
+      "lily": [
+       0.2,
+       0.6
+      ]
+     },
+     "acts": {
+      "lily": "walk"
+     },
+     "cam": "track:lily"
+    },
+    {
+     "who": "lily",
+     "text": "Oh. Oh wow. That is not a frog.",
+     "acts": {
+      "lily": "shocked"
+     },
+     "exprs": {
+      "lily": "surprised"
+     },
+     "cam": "close:lily"
+    },
+    {
+     "who": "max",
+     "text": "Right? I think he's lost. He only says one word.",
+     "acts": {
+      "max": "idle"
+     },
+     "cam": "two:max,lily"
+    },
+    {
+     "who": "pip",
+     "text": "Pip pip!",
+     "acts": {
+      "pip": "happy"
+     },
+     "sfx": "uiPops",
+     "cam": "low:pip"
+    },
+    {
+     "who": "lily",
+     "text": "Then that's his name. Hi, Pip. Where did you come from?",
+     "acts": {
+      "lily": "kneel"
+     },
+     "exprs": {
+      "lily": "happy"
+     },
+     "cam": "ots:pip>lily"
+    },
+    {
+     "who": "narrator",
+     "text": "Pip pointed at a little sticker on his chest. It was old, scratched, and almost impossible to read.",
+     "acts": {
+      "pip": "point"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "lily",
+     "text": "Property of... Room... something. The rest is gone.",
+     "acts": {
+      "lily": "think"
+     },
+     "exprs": {
+      "lily": "thinking"
+     },
+     "cam": "medium:lily"
+    },
+    {
+     "who": "narrator",
+     "text": "That's when a voice they both knew came from behind the trees.",
+     "music": "sneaky",
+     "cam": "wide"
+    },
+    {
+     "who": "rex",
+     "text": "Well, well. What have we got here? Is that a robot?",
+     "acts": {
+      "rex": "walk"
+     },
+     "moves": {
+      "rex": [
+       3.0,
+       0.8
+      ]
+     },
+     "exprs": {
+      "rex": "smirk"
+     },
+     "cam": "track:rex"
+    },
+    {
+     "who": "max",
+     "text": "Rex. Of course it's Rex.",
+     "acts": {
+      "max": "idle"
+     },
+     "exprs": {
+      "max": "angry"
+     },
+     "cam": "close:max"
+    },
+    {
+     "who": "rex",
+     "text": "You know how much the scrap shop pays for robot parts? Hand it over, Max.",
+     "acts": {
+      "rex": "point"
+     },
+     "cam": "low:rex"
+    },
+    {
+     "who": "lily",
+     "text": "He's not an it. And he's not for sale.",
+     "acts": {
+      "lily": "angry"
+     },
+     "exprs": {
+      "lily": "angry"
+     },
+     "cam": "two:lily,rex"
+    },
+    {
+     "who": "pip",
+     "text": "Pip... pip...",
+     "acts": {
+      "pip": "scared"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "max",
+     "text": "Lily. On three, we run. One. Two...",
+     "acts": {
+      "max": "idle"
+     },
+     "exprs": {
+      "max": "smirk"
+     },
+     "cam": "close:max"
+    },
+    {
+     "who": "max",
+     "text": "Three!",
+     "acts": {
+      "max": "run",
+      "lily": "run",
+      "pip": "run"
+     },
+     "moves": {
+      "max": [
+       -8.5,
+       2.0
+      ],
+      "lily": [
+       -8.0,
+       1.2
+      ],
+      "pip": [
+       -7.8,
+       0.4
+      ]
+     },
+     "sfx": "woosh",
+     "cam": "wide"
+    },
+    {
+     "who": "rex",
+     "text": "Hey! Come back here!",
+     "acts": {
+      "rex": "angry"
+     },
+     "exprs": {
+      "rex": "angry"
+     },
+     "cam": "medium:rex"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "tod": "sunset",
+   "music": "adventure",
+   "caption": "Ten minutes later\u2026",
+   "place": {
+    "max": [
+     5.5,
+     1.4,
+     -90
+    ],
+    "lily": [
+     6.2,
+     0.8,
+     -90
+    ],
+    "pip": [
+     6.8,
+     1.9,
+     -90
+    ],
+    "gus": [
+     -2.5,
+     1.0,
+     40
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "They ran past the bakery, past the bus stop, and past a very confused cat.",
+     "acts": {
+      "max": "run",
+      "lily": "run",
+      "pip": "run"
+     },
+     "moves": {
+      "max": [
+       0.6,
+       1.2
+      ],
+      "lily": [
+       1.4,
+       0.6
+      ],
+      "pip": [
+       2.0,
+       1.8
+      ]
+     },
+     "cam": "wide"
+    },
+    {
+     "who": "lily",
+     "text": "I think... we lost him. I can't feel my legs.",
+     "acts": {
+      "lily": "sad"
+     },
+     "exprs": {
+      "lily": "sad"
+     },
+     "cam": "medium:lily"
+    },
+    {
+     "who": "gus",
+     "text": "Max? Lily? Why are you running? Is it a sale? Is there free pizza somewhere?",
+     "acts": {
+      "gus": "walk"
+     },
+     "moves": {
+      "gus": [
+       -0.9,
+       1.0
+      ]
+     },
+     "exprs": {
+      "gus": "surprised"
+     },
+     "cam": "track:gus"
+    },
+    {
+     "who": "max",
+     "text": "Gus! Perfect timing. We need your brain. Your big, nerdy, beautiful brain.",
+     "acts": {
+      "max": "talk"
+     },
+     "exprs": {
+      "max": "happy"
+     },
+     "cam": "two:max,gus"
+    },
+    {
+     "who": "gus",
+     "text": "Flattery works on me. What's the problem?",
+     "acts": {
+      "gus": "shrug"
+     },
+     "cam": "close:gus"
+    },
+    {
+     "who": "pip",
+     "text": "Pip!",
+     "acts": {
+      "pip": "wave"
+     },
+     "exprs": {
+      "pip": "happy"
+     },
+     "sfx": "uiPop",
+     "cam": "low:pip"
+    },
+    {
+     "who": "gus",
+     "text": "Is that... a model seven helper bot? They stopped making those before we were born!",
+     "acts": {
+      "gus": "shocked"
+     },
+     "exprs": {
+      "gus": "surprised"
+     },
+     "sfx": "alert",
+     "cam": "close:gus"
+    },
+    {
+     "who": "lily",
+     "text": "Can you fix him? He can only say his own name.",
+     "acts": {
+      "lily": "idle"
+     },
+     "cam": "ots:gus>lily"
+    },
+    {
+     "who": "gus",
+     "text": "His voice chip is probably dusty. Give me a screwdriver, a quiet room, and two cookies.",
+     "acts": {
+      "gus": "think"
+     },
+     "exprs": {
+      "gus": "thinking"
+     },
+     "cam": "medium:gus"
+    },
+    {
+     "who": "max",
+     "text": "My house. Mom made cookies this morning.",
+     "acts": {
+      "max": "point"
+     },
+     "cam": "medium:max"
+    },
+    {
+     "who": "gus",
+     "text": "Then what are we waiting for?",
+     "acts": {
+      "gus": "cheer"
+     },
+     "exprs": {
+      "gus": "happy"
+     },
+     "cam": "wide"
+    }
+   ]
+  },
+  {
+   "set": "cafe",
+   "tod": "sunset",
+   "music": "sneaky",
+   "caption": "Meanwhile, at Ray's Caf\u00e9",
+   "place": {
+    "ray": [
+     -3.6,
+     -1.6,
+     20
+    ],
+    "max": [
+     6.5,
+     1.2,
+     -90
+    ],
+    "lily": [
+     7.2,
+     0.6,
+     -90
+    ],
+    "pip": [
+     7.6,
+     1.8,
+     -90
+    ],
+    "gus": [
+     8.2,
+     1.0,
+     -90
+    ],
+    "rex": [
+     9.5,
+     0.4,
+     -90
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the way, they ducked into the only place in town where Rex was not allowed. Grandpa Ray's caf\u00e9.",
+     "acts": {
+      "max": "run",
+      "lily": "run",
+      "pip": "run",
+      "gus": "run"
+     },
+     "moves": {
+      "max": [
+       -1.2,
+       1.0
+      ],
+      "lily": [
+       0.2,
+       0.4
+      ],
+      "pip": [
+       0.9,
+       1.6
+      ],
+      "gus": [
+       1.6,
+       0.9
+      ]
+     },
+     "cam": "wide"
+    },
+    {
+     "who": "ray",
+     "text": "Well, look who came in like a herd of wild horses. Wipe your feet, young ones.",
+     "acts": {
+      "ray": "talk"
+     },
+     "exprs": {
+      "ray": "smirk"
+     },
+     "cam": "medium:ray"
+    },
+    {
+     "who": "max",
+     "text": "Grandpa Ray! We need to hide for a minute. Is that okay?",
+     "acts": {
+      "max": "talk"
+     },
+     "exprs": {
+      "max": "scared"
+     },
+     "cam": "two:max,lily"
+    },
+    {
+     "who": "ray",
+     "text": "Hiding from Rex again, I suppose. Sit, sit. Nobody gets bullied in my caf\u00e9.",
+     "acts": {
+      "ray": "walk"
+     },
+     "moves": {
+      "ray": [
+       -2.2,
+       0.6
+      ]
+     },
+     "cam": "track:ray"
+    },
+    {
+     "who": "narrator",
+     "text": "Grandpa Ray was the oldest man in Synapse City. He had seen everything, and nothing surprised him. Until now.",
+     "cam": "wide"
+    },
+    {
+     "who": "ray",
+     "text": "Good heavens. Is that a model seven? I haven't seen one of those since the old science fair.",
+     "acts": {
+      "ray": "shocked"
+     },
+     "exprs": {
+      "ray": "surprised"
+     },
+     "sfx": "boom",
+     "cam": "close:ray"
+    },
+    {
+     "who": "pip",
+     "text": "Pip!",
+     "acts": {
+      "pip": "wave"
+     },
+     "exprs": {
+      "pip": "happy"
+     },
+     "sfx": "uiPop",
+     "cam": "low:pip"
+    },
+    {
+     "who": "lily",
+     "text": "You know what he is? Do you know where he belongs?",
+     "acts": {
+      "lily": "talk"
+     },
+     "cam": "ots:ray>lily"
+    },
+    {
+     "who": "ray",
+     "text": "Not exactly. But I know this. A lost thing is never truly lost while someone is still looking for it.",
+     "acts": {
+      "ray": "think"
+     },
+     "exprs": {
+      "ray": "thinking"
+     },
+     "music": "warm",
+     "cam": "close:ray"
+    },
+    {
+     "who": "ray",
+     "text": "Somebody, somewhere, built this little fellow with love. And love leaves a trail.",
+     "acts": {
+      "ray": "talk"
+     },
+     "cam": "medium:ray"
+    },
+    {
+     "who": "narrator",
+     "text": "Just then, a shadow passed the window. Spiky hair. Angry footsteps.",
+     "acts": {
+      "rex": "walk"
+     },
+     "moves": {
+      "rex": [
+       4.4,
+       2.4
+      ]
+     },
+     "music": "sneaky",
+     "sfx": "dundun",
+     "cam": "wide"
+    },
+    {
+     "who": "gus",
+     "text": "Everybody act normal. Normal! Why is nobody acting normal?",
+     "acts": {
+      "gus": "scared",
+      "max": "read",
+      "lily": "sit"
+     },
+     "exprs": {
+      "gus": "scared"
+     },
+     "hold": {
+      "max": "book"
+     },
+     "cam": "close:gus"
+    },
+    {
+     "who": "max",
+     "text": "Gus, you are the only one not acting normal.",
+     "acts": {
+      "max": "sitTalk"
+     },
+     "cam": "medium:max"
+    },
+    {
+     "who": "narrator",
+     "text": "Rex stopped. He looked left. He looked right. And then he walked away, muttering about stupid robots.",
+     "acts": {
+      "rex": "lookAround"
+     },
+     "cam": "medium:rex"
+    },
+    {
+     "who": "rex",
+     "text": "Ugh. Whatever. I'll find them tomorrow.",
+     "acts": {
+      "rex": "walk"
+     },
+     "moves": {
+      "rex": [
+       11,
+       2.4
+      ]
+     },
+     "exprs": {
+      "rex": "angry"
+     },
+     "cam": "wide"
+    },
+    {
+     "who": "lily",
+     "text": "That was close. Way too close.",
+     "acts": {
+      "lily": "sitTalk",
+      "max": "sit"
+     },
+     "hold": {
+      "max": "none"
+     },
+     "exprs": {
+      "lily": "neutral"
+     },
+     "cam": "two:lily,max"
+    },
+    {
+     "who": "ray",
+     "text": "Off you go now. And take a cookie for the road. Robots like cookies, don't they?",
+     "acts": {
+      "ray": "happy"
+     },
+     "hold": {
+      "ray": "cup"
+     },
+     "exprs": {
+      "ray": "happy"
+     },
+     "music": "comedy",
+     "cam": "medium:ray"
+    },
+    {
+     "who": "pip",
+     "text": "Pip. Pip pip.",
+     "acts": {
+      "pip": "shrug"
+     },
+     "sfx": "quack",
+     "cam": "close:pip"
+    },
+    {
+     "who": "gus",
+     "text": "I'll eat his. For science.",
+     "acts": {
+      "gus": "eat"
+     },
+     "exprs": {
+      "gus": "happy"
+     },
+     "cam": "close:gus"
+    }
+   ]
+  },
+  {
+   "set": "home",
+   "tod": "night",
+   "music": "mystery",
+   "caption": "Max's house \u2014 that night",
+   "place": {
+    "gus": [
+     0.0,
+     0.6,
+     0
+    ],
+    "max": [
+     -1.8,
+     1.0,
+     30
+    ],
+    "lily": [
+     1.9,
+     1.1,
+     -30
+    ],
+    "pip": [
+     0.9,
+     0.2,
+     -60
+    ],
+    "mia": [
+     -3.4,
+     1.8,
+     60
+    ],
+    "rosa": [
+     4.5,
+     1.5,
+     -60
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "By the time the moon came up, Gus had turned the living room into a laboratory.",
+     "acts": {
+      "gus": "type"
+     },
+     "cam": "wide"
+    },
+    {
+     "who": "rosa",
+     "text": "Max, why is there a robot on my coffee table?",
+     "acts": {
+      "rosa": "shocked"
+     },
+     "exprs": {
+      "rosa": "surprised"
+     },
+     "cam": "medium:rosa"
+    },
+    {
+     "who": "max",
+     "text": "It's a long story, Mom. Can he stay for dinner? He doesn't eat. Probably.",
+     "acts": {
+      "max": "shrug"
+     },
+     "cam": "two:max,rosa"
+    },
+    {
+     "who": "rosa",
+     "text": "Just keep the screwdrivers away from your sister.",
+     "acts": {
+      "rosa": "facepalm"
+     },
+     "exprs": {
+      "rosa": "smirk"
+     },
+     "cam": "close:rosa"
+    },
+    {
+     "who": "mia",
+     "text": "Hi, robot! I'm Mia! I'm six! Do you like unicorns?",
+     "acts": {
+      "mia": "jump"
+     },
+     "moves": {
+      "mia": [
+       -0.6,
+       1.7
+      ]
+     },
+     "exprs": {
+      "mia": "happy"
+     },
+     "cam": "low:mia"
+    },
+    {
+     "who": "pip",
+     "text": "Pip.",
+     "acts": {
+      "pip": "shrug"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "mia",
+     "text": "He said yes. I can tell.",
+     "acts": {
+      "mia": "happy"
+     },
+     "cam": "medium:mia"
+    },
+    {
+     "who": "gus",
+     "text": "Okay, everyone quiet. Cleaning the voice chip in three, two, one...",
+     "acts": {
+      "gus": "type"
+     },
+     "cam": "close:gus"
+    },
+    {
+     "who": "narrator",
+     "text": "There was a tiny spark, a puff of dust, and then a very small voice.",
+     "sfx": "uiRiser",
+     "cam": "low:pip"
+    },
+    {
+     "who": "pip",
+     "text": "Hello. Hello? Oh! I can talk again! Thank you, kind strangers!",
+     "acts": {
+      "pip": "cheer"
+     },
+     "exprs": {
+      "pip": "happy"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "lily",
+     "text": "He talks! Pip, you talk!",
+     "acts": {
+      "lily": "clap"
+     },
+     "exprs": {
+      "lily": "happy"
+     },
+     "cam": "medium:lily"
+    },
+    {
+     "who": "pip",
+     "text": "I was built to help in a classroom. Room seven. But one day the lights went out, and I was put in a box.",
+     "acts": {
+      "pip": "sad"
+     },
+     "exprs": {
+      "pip": "sad"
+     },
+     "music": "sad",
+     "cam": "close:pip"
+    },
+    {
+     "who": "pip",
+     "text": "I waited for a very long time. Then the box fell off a truck, and I rolled into the park.",
+     "acts": {
+      "pip": "sad"
+     },
+     "cam": "two:pip,max"
+    },
+    {
+     "who": "max",
+     "text": "That's awful. Do you remember who built you?",
+     "acts": {
+      "max": "kneel"
+     },
+     "exprs": {
+      "max": "sad"
+     },
+     "cam": "ots:pip>max"
+    },
+    {
+     "who": "pip",
+     "text": "A boy. He had big glasses and he hummed while he worked. He called me his best friend.",
+     "acts": {
+      "pip": "think"
+     },
+     "exprs": {
+      "pip": "thinking"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "gus",
+     "text": "Room seven... Synapse City School has a Room seven. That's Mr. Bolt's classroom.",
+     "acts": {
+      "gus": "think"
+     },
+     "exprs": {
+      "gus": "thinking"
+     },
+     "sfx": "alert",
+     "cam": "medium:gus"
+    },
+    {
+     "who": "lily",
+     "text": "Mr. Bolt? The man who gave me detention for sneezing too loudly?",
+     "acts": {
+      "lily": "shocked"
+     },
+     "exprs": {
+      "lily": "surprised"
+     },
+     "cam": "close:lily"
+    },
+    {
+     "who": "max",
+     "text": "Tomorrow we take Pip to school. If anyone knows where he belongs, it's Room seven.",
+     "acts": {
+      "max": "idle"
+     },
+     "exprs": {
+      "max": "neutral"
+     },
+     "cam": "medium:max"
+    },
+    {
+     "who": "narrator",
+     "text": "But outside the window, someone had been listening.",
+     "music": "tense",
+     "cam": "wide"
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "tod": "day",
+   "music": "comedy",
+   "caption": "The next morning",
+   "place": {
+    "bolt": [
+     -1.2,
+     -0.6,
+     0
+    ],
+    "max": [
+     1.0,
+     1.4,
+     160
+    ],
+    "lily": [
+     2.2,
+     1.0,
+     160
+    ],
+    "gus": [
+     0.0,
+     1.9,
+     170
+    ],
+    "pip": [
+     1.6,
+     1.9,
+     160
+    ]
+   },
+   "lines": [
+    {
+     "who": "bolt",
+     "text": "Good morning, class. Today we will discuss fractions. Try to contain your excitement.",
+     "acts": {
+      "bolt": "talk"
+     },
+     "exprs": {
+      "bolt": "neutral"
+     },
+     "cam": "medium:bolt"
+    },
+    {
+     "who": "narrator",
+     "text": "Mr. Bolt was famous for three things. He never smiled. He never laughed. And he always knew when someone was hiding something.",
+     "cam": "wide"
+    },
+    {
+     "who": "bolt",
+     "text": "Max. Why is your backpack humming?",
+     "acts": {
+      "bolt": "point"
+     },
+     "exprs": {
+      "bolt": "angry"
+     },
+     "sfx": "dundun",
+     "cam": "close:bolt"
+    },
+    {
+     "who": "max",
+     "text": "Humming? My backpack? Ha. No. That's... my stomach. I skipped breakfast.",
+     "acts": {
+      "max": "shrug"
+     },
+     "exprs": {
+      "max": "scared"
+     },
+     "cam": "close:max"
+    },
+    {
+     "who": "pip",
+     "text": "Hello!",
+     "acts": {
+      "pip": "wave"
+     },
+     "exprs": {
+      "pip": "happy"
+     },
+     "sfx": "uiPop",
+     "cam": "low:pip"
+    },
+    {
+     "who": "gus",
+     "text": "Well. So much for the plan.",
+     "acts": {
+      "gus": "facepalm"
+     },
+     "cam": "medium:gus"
+    },
+    {
+     "who": "narrator",
+     "text": "Mr. Bolt walked over slowly. Very slowly. Every step sounded like the end of the world.",
+     "acts": {
+      "bolt": "walk"
+     },
+     "moves": {
+      "bolt": [
+       0.6,
+       0.6
+      ]
+     },
+     "music": "tense",
+     "cam": "track:bolt"
+    },
+    {
+     "who": "narrator",
+     "text": "And then he stopped. And he stared at Pip. And for the first time in twenty years, his voice shook.",
+     "acts": {
+      "bolt": "shocked"
+     },
+     "exprs": {
+      "bolt": "surprised"
+     },
+     "cam": "close:bolt"
+    },
+    {
+     "who": "bolt",
+     "text": "Pip? Is that really you?",
+     "acts": {
+      "bolt": "kneel"
+     },
+     "exprs": {
+      "bolt": "sad"
+     },
+     "music": "warm",
+     "cam": "two:bolt,pip"
+    },
+    {
+     "who": "pip",
+     "text": "That voice. You hum when you think. You are... Arthur! Little Arthur with the big glasses!",
+     "acts": {
+      "pip": "cheer"
+     },
+     "exprs": {
+      "pip": "love"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "lily",
+     "text": "Wait. Mr. Bolt's first name is Arthur?",
+     "acts": {
+      "lily": "shocked"
+     },
+     "exprs": {
+      "lily": "surprised"
+     },
+     "cam": "medium:lily"
+    },
+    {
+     "who": "bolt",
+     "text": "I built you when I was eleven. In this very room. When the school closed the robotics club, they took you away, and I never found you.",
+     "acts": {
+      "bolt": "cry"
+     },
+     "exprs": {
+      "bolt": "sad"
+     },
+     "cam": "close:bolt"
+    },
+    {
+     "who": "bolt",
+     "text": "I think I stopped smiling that day.",
+     "acts": {
+      "bolt": "sad"
+     },
+     "cam": "medium:bolt"
+    },
+    {
+     "who": "pip",
+     "text": "Then smile now, Arthur. I found my way back.",
+     "acts": {
+      "pip": "hug",
+      "bolt": "hug"
+     },
+     "exprs": {
+      "pip": "happy",
+      "bolt": "happy"
+     },
+     "cam": "two:bolt,pip"
+    },
+    {
+     "who": "narrator",
+     "text": "And Mr. Bolt smiled. It was a little rusty. But it was real.",
+     "cam": "close:bolt"
+    },
+    {
+     "who": "max",
+     "text": "Okay, I'm not crying. There's just dust in this classroom.",
+     "acts": {
+      "max": "cry"
+     },
+     "exprs": {
+      "max": "sad"
+     },
+     "cam": "close:max"
+    },
+    {
+     "who": "gus",
+     "text": "So much dust.",
+     "acts": {
+      "gus": "cry"
+     },
+     "exprs": {
+      "gus": "sad"
+     },
+     "cam": "medium:gus"
+    }
+   ]
+  },
+  {
+   "set": "rooftop",
+   "tod": "sunset",
+   "music": "warm",
+   "caption": "After school",
+   "place": {
+    "max": [
+     -1.4,
+     0.8,
+     30
+    ],
+    "lily": [
+     0.0,
+     1.2,
+     0
+    ],
+    "pip": [
+     1.2,
+     0.6,
+     -20
+    ],
+    "bolt": [
+     2.6,
+     1.3,
+     -40
+    ],
+    "rex": [
+     -5.8,
+     0.6,
+     90
+    ]
+   },
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, on the school rooftop, the sky turned orange, like the whole city was blushing.",
+     "cam": "wide"
+    },
+    {
+     "who": "bolt",
+     "text": "Thank you, all of you. Starting tomorrow, the robotics club is open again. Pip will be our first member.",
+     "acts": {
+      "bolt": "talk"
+     },
+     "exprs": {
+      "bolt": "happy"
+     },
+     "cam": "medium:bolt"
+    },
+    {
+     "who": "lily",
+     "text": "Does this mean no more detention for sneezing?",
+     "acts": {
+      "lily": "idle"
+     },
+     "exprs": {
+      "lily": "smirk"
+     },
+     "cam": "close:lily"
+    },
+    {
+     "who": "bolt",
+     "text": "Let's not get carried away.",
+     "acts": {
+      "bolt": "idle"
+     },
+     "exprs": {
+      "bolt": "smirk"
+     },
+     "sfx": "bwong",
+     "cam": "close:bolt"
+    },
+    {
+     "who": "rex",
+     "text": "Um. Hey.",
+     "acts": {
+      "rex": "walk"
+     },
+     "moves": {
+      "rex": [
+       -3.0,
+       0.9
+      ]
+     },
+     "exprs": {
+      "rex": "sad"
+     },
+     "music": "sad",
+     "cam": "track:rex"
+    },
+    {
+     "who": "max",
+     "text": "Rex. If you're here for the scrap shop, you can turn right around.",
+     "acts": {
+      "max": "angry"
+     },
+     "exprs": {
+      "max": "angry"
+     },
+     "cam": "two:max,rex"
+    },
+    {
+     "who": "rex",
+     "text": "I'm not. I followed you last night. I heard the whole story through the window.",
+     "acts": {
+      "rex": "sad"
+     },
+     "cam": "close:rex"
+    },
+    {
+     "who": "rex",
+     "text": "I didn't know he had a family. I'm sorry, Pip. That was a rotten thing to do.",
+     "acts": {
+      "rex": "bow"
+     },
+     "cam": "medium:rex"
+    },
+    {
+     "who": "pip",
+     "text": "Everyone gets lost sometimes, Rex. The important thing is finding your way back.",
+     "acts": {
+      "pip": "walk"
+     },
+     "moves": {
+      "pip": [
+       -2.2,
+       1.4
+      ]
+     },
+     "exprs": {
+      "pip": "happy"
+     },
+     "music": "warm",
+     "cam": "two:pip,rex"
+    },
+    {
+     "who": "rex",
+     "text": "Can I... join the robotics club too?",
+     "acts": {
+      "rex": "idle"
+     },
+     "exprs": {
+      "rex": "neutral"
+     },
+     "cam": "close:rex"
+    },
+    {
+     "who": "bolt",
+     "text": "Only if you promise to build things instead of breaking them.",
+     "acts": {
+      "bolt": "point"
+     },
+     "exprs": {
+      "bolt": "happy"
+     },
+     "cam": "medium:bolt"
+    },
+    {
+     "who": "rex",
+     "text": "Deal.",
+     "acts": {
+      "rex": "handshake",
+      "pip": "handshake"
+     },
+     "exprs": {
+      "rex": "happy"
+     },
+     "sfx": "snap",
+     "cam": "two:rex,pip"
+    },
+    {
+     "who": "narrator",
+     "text": "And just like that, a lost little robot had found his way home. And Synapse City had one less bully, and one more friend.",
+     "acts": {
+      "max": "happy",
+      "lily": "happy"
+     },
+     "music": "epic",
+     "cam": "wide"
+    },
+    {
+     "who": "narrator",
+     "text": "But as the sun went down, Pip's eyes began to blink. Blue. Then red. Then blue again.",
+     "acts": {
+      "pip": "shocked"
+     },
+     "exprs": {
+      "pip": "surprised"
+     },
+     "music": "mystery",
+     "sfx": "alert",
+     "cam": "close:pip"
+    },
+    {
+     "who": "pip",
+     "text": "Oh no. I'm receiving a signal. It's another helper bot. And it's asking for help.",
+     "acts": {
+      "pip": "scared"
+     },
+     "exprs": {
+      "pip": "scared"
+     },
+     "cam": "close:pip"
+    },
+    {
+     "who": "max",
+     "text": "Another robot? Where?",
+     "acts": {
+      "max": "shocked"
+     },
+     "exprs": {
+      "max": "surprised"
+     },
+     "cam": "close:max"
+    },
+    {
+     "who": "pip",
+     "text": "Under the city. Very, very deep.",
+     "acts": {
+      "pip": "point"
+     },
+     "sfx": "dundun",
+     "cam": "low:pip"
+    },
+    {
+     "who": "narrator",
+     "text": "But that... is a story for tomorrow.",
+     "cam": "wide"
+    }
+   ]
+  }
+ ],
+ "logline": "Max finds a tiny lost robot in the park. To get Pip home, he and his friends must outrun a bully, crack a 20-year-old clue, and face the strictest teacher in Synapse City.",
+ "description": "A shaking little robot named Pip only knows one word. With help from Lily, Gus and Grandpa Ray, Max follows a faded sticker to Room Seven, where a grumpy teacher hides the biggest twist of all. And at sunset, Pip picks up a mysterious signal from deep under the city...",
+ "tags": [
+  "robot story",
+  "lost robot",
+  "stickman cartoon",
+  "3d stickman",
+  "animated short film",
+  "friendship story",
+  "mystery story",
+  "plot twist",
+  "kids and family",
+  "Synapse City"
+ ],
+ "cliffhanger": "Pip receives a distress signal from another helper bot deep under the city.",
+ "thumb": {
+  "set": "park",
+  "tod": "day",
+  "text": "HE FOUND A ROBOT",
+  "hero": {
+   "id": "max",
+   "act": "shocked",
+   "expr": "surprised"
+  },
+  "side": {
+   "id": "pip",
+   "act": "wave",
+   "expr": "happy"
+  }
+ }
+}
