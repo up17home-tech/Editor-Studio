@@ -14,8 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: tools
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null
-          pip install -q -U yt-dlp || true
+          (timeout 90 npm i --silent --no-audit --no-fund --prefix /tmp/ff ffmpeg-static@5 ffprobe-static@3 && sudo cp /tmp/ff/node_modules/ffmpeg-static/ffmpeg /tmp/ff/node_modules/ffprobe-static/bin/linux/x64/ffprobe /usr/local/bin/ && sudo chmod +x /usr/local/bin/ff* && ffmpeg -version | head -1 && ffprobe -version | head -1 && which jq) || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null; }
+          true
       - name: run
         run: mkdir -p out && bash run.sh
       - name: push result
